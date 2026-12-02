@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#20312c;font:16px system-ui,-apple-system,sans-serif}header{display:flex;align-items:center;justify-content:space-between;padding:16px;gap:8px;background:#24483e;color:white}h1{font-size:21px;margin:0}h2{font-size:20px}h3{font-size:16px;margin:0 0 12px}main{max-width:850px;margin:auto;padding:16px 16px 110px}section{background:white;border:1px solid #dce4df;border-radius:12px;padding:16px;margin:12px 0}button,input,select{font:inherit;border:1px solid #c8d3ce;border-radius:8px;padding:10px;color:inherit}button{cursor:pointer;background:white}button.primary,header button,nav button.active{background:#24483e;color:white;border-color:#24483e}header button{background:#fff;color:#24483e}nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:white;border-top:1px solid #dce4df;padding:8px 4px calc(8px + env(safe-area-inset-bottom));gap:4px}nav button{flex:1;max-width:200px;font-size:13px;padding:10px 3px}label{display:block;margin:10px 0 4px;font-size:14px}input:not([type=checkbox]),select{width:100%;background:white;min-width:0}input[type=checkbox]{width:20px;height:20px;vertical-align:middle}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:#edf3ef;border-radius:8px;padding:12px}.metric strong{display:block;font-size:22px;margin-top:5px}.line{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #edf0ee}.line:last-child{border:0}.muted,small{color:#65746d;font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.danger{color:#aa3333}.positive{color:#197047}.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}.red{background:#cc4747}.amber{background:#e7ad37}.green{background:#43a36d}.colour{width:48px;height:40px;border:3px solid transparent}.colour[aria-pressed=true]{border-color:#24352e;outline:2px solid white;outline-offset:-5px}dialog{width:min(94vw,520px);max-height:90dvh;overflow:auto;border:0;border-radius:14px;padding:20px;color:inherit}dialog::backdrop{background:#0007}form h2{margin-top:0}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}progress{width:100%;accent-color:#24483e}p{line-height:1.5}button:disabled{opacity:.5} @media(max-width:360px){.metric strong{font-size:18px}}
+
+.transaction-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.transaction-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.transaction-types button[aria-pressed="true"] {
+    background: #24483e;
+    color: white;
+    border-color: #24483e;
+}
